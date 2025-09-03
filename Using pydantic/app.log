@@ -1,0 +1,37 @@
+2025-09-02 15:57:03,929 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 15:57:04,356 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json?key=f9bd2e92cf88440096c55256250209&q=Pune HTTP/1.1" 200 None
+2025-09-02 15:57:04,361 - INFO - Data saved into data.json
+2025-09-02 15:57:29,826 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 15:57:30,260 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json?key=f9bd2e92cf88440096c55256250209&q=Wakanda HTTP/1.1" 200 None
+2025-09-02 15:57:30,265 - INFO - Data saved into data.json
+2025-09-02 15:57:53,027 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 15:57:53,401 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json?key=f9bd2e92cf88440096c55256250209&q=pune HTTP/1.1" 200 None
+2025-09-02 15:57:53,418 - INFO - Data saved into data.json
+2025-09-02 16:43:27,271 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 16:43:27,632 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json?key=f9bd2e92cf88440096c55256250209&q=pune HTTP/1.1" 200 None
+2025-09-02 16:43:27,640 - INFO - Data saved into data.json
+2025-09-02 16:45:21,941 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 16:45:22,369 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json?key=f9bd2e92cf88440096c55256250209&q=London HTTP/1.1" 200 None
+2025-09-02 16:45:22,372 - INFO - Data saved into data.json
+2025-09-02 16:46:14,093 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 16:46:14,495 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json+hihidsad?key=f9bd2e92cf88440096c55256250209&q=London HTTP/1.1" 400 55
+2025-09-02 16:46:14,498 - INFO - Data saved into data.json
+2025-09-02 16:46:14,524 - ERROR - Error: 'location'
+2025-09-02 16:51:37,037 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 16:51:37,459 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json+?key=f9bd2e92cf88440096c55256250209&q=London HTTP/1.1" 400 None
+2025-09-02 16:51:37,461 - INFO - Data saved into data.json
+2025-09-02 16:51:37,467 - ERROR - Error: 'location'
+2025-09-02 16:55:49,248 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 16:55:49,671 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json+?key=f9bd2e92cf88440096c55256250209&q=pune HTTP/1.1" 400 55
+2025-09-02 16:55:49,673 - INFO - Data saved into data.json
+2025-09-02 16:55:49,678 - ERROR - Error: 'location'
+2025-09-02 16:56:20,429 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 16:56:20,800 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json+?key=f9bd2e92cf88440096c55256250209&q=pune HTTP/1.1" 400 55
+2025-09-02 16:56:20,802 - INFO - Data saved into data.json
+2025-09-02 16:56:20,808 - ERROR - Error: 'location'
+2025-09-02 16:57:07,388 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 16:57:07,728 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json?key=f9bd2e92cf88440096c55256250209&q=pune HTTP/1.1" 200 None
+2025-09-02 16:57:07,731 - INFO - Data saved into data.json
+2025-09-02 16:57:38,966 - DEBUG - Starting new HTTP connection (1): api.weatherapi.com:80
+2025-09-02 16:57:39,102 - DEBUG - http://api.weatherapi.com:80 "GET /v1/current.json?key=f9bd2e92cf88440096c55256250209&q=pune HTTP/1.1" 200 None
+2025-09-02 16:57:39,108 - INFO - Data saved into data.json
